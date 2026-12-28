@@ -1,5 +1,5 @@
 //==================================================================
-// SPDX-License-Identifier: ISC
+// MIT License
 // Copyright 2026 Lee Louque.
 //==================================================================
 #include "helpers/GmpiPluginEditor.h"
