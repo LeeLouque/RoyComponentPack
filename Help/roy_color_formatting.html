@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<meta content="en-us" http-equiv="Content-Language" />
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+<meta name="author" content="Lee Louque" />
+<title>Roy Comparison - Index</title>
+<link rel="icon" type="image/x-icon" href="images/favicon.ico" />
+</head>
+
+<body style="background-color: #0066CC">
+
+<table style="width: 100%">
+	<tr>
+		<td style="text-align: center">
+		<table align="center" cellpadding="2" cellspacing="0" style="width: 75%; border: 2px solid #000000; background-color: #FFFFFF; border-collapse: collapse;">
+			<tr>
+				<td style="font-weight: 700; color: #FFFFFF; background-color: #696969; font-size: x-large;">
+				Color Formatting</td>
+			</tr>
+			<tr>
+				<td style="text-align: left">
+				<a href="roy_index.html">
+				Main Index</a><br />
+				<br />
+				Modules that except color for input can specify the color in a few different formats.
+				<br />
+				For illustration purposes, the color values here represent white.
+				<table style="width: 100%">
+					<tr>
+						<td style="text-align: left; background-color: #C0C0C0;">
+						<strong>Decimal</strong></td>
+					</tr>
+					<tr>
+						<td style="text-align: left; background-color: #F5F5F5; height: 23px;">
+						Value: <span style="font-size: x-large">4294967295</span><br />
+						<br />
+						The color representation is in a number value, which get 
+						assembled <br />
+						together from 4 8bit values. This one is harder to 
+						distinguish the individual<br />
+						color channels by eye, so it makes it difficult to write 
+						out by hand so I won't <br />
+						go into great detail on this one.</td>
+					</tr>
+					<tr>
+						<td style="text-align: left; background-color: #C0C0C0; height: 23px;">
+						<strong>Hexadecimal</strong></td>
+					</tr>
+					<tr>
+						<td style="text-align: left; background-color: #F5F5F5; height: 23px;">
+						Value: <span style="font-size: x-large">#ff</span><span style="color: #FF0000; font-size: x-large;">ff</span><span style="color: #00FF00; font-size: x-large;">ff</span><span style="color: #0000FF"><span style="font-size: x-large">ff</span><br />
+						</span><br />
+						Each color component is represented as two 
+						characters, each character in the range 0 to F.<br />
+						The # at the beginning is there 
+						so that the module knows
+						that it's<br />
+						a hex value to distinguish itself from other 
+								format types.<br />
+						The next two characters are 
+								alpha transparency, and the next two or red, 
+								<br />
+						and then green and blue. The characters can be upper 
+						case or lower case.<br />
+						<span style="background-color: #FFFF00">#Alpha 
+						transparency - red - green - blue</span></td>
+					</tr>
+					<tr>
+						<td style="text-align: left; background-color: #C0C0C0; height: 23px;">
+						<strong>RGB</strong></td>
+					</tr>
+					<tr>
+						<td style="text-align: left; background-color: #F5F5F5; height: 23px;">
+						Value: <span style="font-size: x-large">RGB(</span><span style="color: #FF0000; font-size: x-large;">255</span>,<span style="color: #00FF00; font-size: x-large;">255</span>,<span style="color: #0000FF; font-size: x-large;">255</span><span style="font-size: x-large">)</span><br />
+						<br />
+						Each color component is represented as a 
+						value in the range 0 to 255.<br />
+						The RGB at the beginning specifies the text format being 
+						used followed by<br />
+&nbsp;a list of 3 values which are enclosed by ( and ) characters.<br />
+						<span style="background-color: #FFFF00">RGB(red,green,blue)</span></td>
+					</tr>
+					<tr>
+						<td style="text-align: left; background-color: #C0C0C0; height: 23px;">
+						<strong>ARGB</strong></td>
+					</tr>
+					<tr>
+						<td style="text-align: left; background-color: #F5F5F5; height: 23px;">
+						Value: <span style="font-size: x-large">ARGB(255,</span><span style="color: #FF0000; font-size: x-large;">255</span>,<span style="color: #00FF00; font-size: x-large;">255</span>,<span style="color: #0000FF; font-size: x-large;">255</span><span style="font-size: x-large">)</span><br />
+						<br />
+						Each color component is represented as a 
+						value in the range 0 to 255.<br />
+						The RGB at the beginning specifies the text format being 
+						used followed by<br />
+&nbsp;a list of 4 values which are enclosed by ( and ) characters.<br />
+						<span style="background-color: #FFFF00">ARGB(Alpha 
+						transparency,red,green,blue)</span></td>
+					</tr>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td style="background-color: #696969">&nbsp;</td>
+			</tr>
+		</table>
+		</td>
+	</tr>
+</table>
+
+</body>
+
+</html>
